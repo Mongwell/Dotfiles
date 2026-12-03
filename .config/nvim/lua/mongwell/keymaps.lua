@@ -33,6 +33,7 @@ keymap("n", "<C-l>", "<C-w>l", opts)
 
 -- NvimTree
 keymap("n", "<leader>o", ":NvimTreeToggle<CR>", opts)
+keymap("n", "<leader>tf", ":NvimTreeFocus<CR>", opts)
 
 -- Resize with arrows
 keymap("n", "<C-Up>", ":resize +2<CR>", opts)
@@ -41,8 +42,8 @@ keymap("n", "<C-Left>", ":vertical resize -2<CR>", opts)
 keymap("n", "<C-Right>", ":vertical resize +2<CR>", opts)
 
 -- Buffers
-keymap("n", "]b", ":bnext<CR>", opts)
-keymap("n", "[b", ":bprevious<CR>", opts)
+keymap("n", "]b", ":BufferLineCycleNext<CR>", opts)
+keymap("n", "[b", ":BufferLineCyclePrev<CR>", opts)
 keymap("n", "<leader>bp", ":BufferLinePick<CR>", opts)
 
 -- Clear search
@@ -82,6 +83,7 @@ keymap("n", "<leader>gl", ":G log<CR>", opts)
 
 -- Gitsigns
 keymap("n", "<leader>gb", ":Gitsigns blame_line<CR>", opts)
+keymap("n", "<leader>gB", ":Gitsigns blame<CR>", opts)
 keymap("n", "<leader>gdt", ":Gitsigns toggle_deleted<CR>", opts)
 keymap("n", "<leader>hP", ":Gitsigns preview_hunk<CR>", opts)
 keymap("n", "<leader>hn", ":Gitsigns next_hunk<CR>", opts)
@@ -91,6 +93,7 @@ keymap("n", "<leader>hr", ":Gitsigns undo_stage_hunk<CR>", opts)
 keymap("n", "<leader>gds", ":Gitsigns diffthis<CR>", opts)
 
 -- Toggleterm
+keymap("n", "<leader>fs", ":TermSelect<CR>", opts)
 keymap("n", "<M-h>", ":ToggleTerm direction=horizontal<CR>", {})
 keymap("n", "<M-v>", ":ToggleTerm direction=vertical<CR>", {})
 keymap("n", "<M-f>", ":ToggleTerm direction=float<CR>", {})
